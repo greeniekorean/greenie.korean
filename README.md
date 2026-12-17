@@ -1,1 +1,0 @@
-# greenie.korean
